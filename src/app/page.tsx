@@ -60,7 +60,7 @@ export default function LandingPage() {
 
   const plans = {
     monthly: {
-      basic: { price: "19,90", period: "/mês" },
+      basic: { price: "20,00", period: "/mês" },
       premium: { price: "39,90", period: "/mês" },
       family: { price: "59,90", period: "/mês" }
     },
